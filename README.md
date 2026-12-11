@@ -16,3 +16,7 @@ Standalone React + Vite wedding invitation website.
 - The A+G monogram is rendered as text.
 
 Wedding names, dates, venues, event details, RSVP contacts, and RSVP families are centralized in `src/main.jsx`.
+
+## Deployment
+
+Vercel uses the site root (`/`) as its asset base by default. The GitHub Actions workflow sets the GitHub Pages subpath automatically.
